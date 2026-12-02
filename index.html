@@ -1,109 +1,314 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Shamnath M - Computer Science undergraduate and software developer." />
-    <meta name="theme-color" content="#0a1020" />
-    <title>Shamnath M | Software Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="custom.css" />
-    <link rel="stylesheet" href="refinement.css" />
-    <link rel="stylesheet" href="final-tune.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="Mr. Shamnath home">Mr. <span>Shamnath</span></a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="sr-only">Open menu</span><span></span><span></span>
-      </button>
-      <nav id="primary-nav" class="nav" aria-label="Primary navigation">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shamnath M — Full-Stack Developer (Class of 2027) in Chennai, India. Building React, Node.js, Python, FastAPI, Flask, and MongoDB applications." />
+  <meta name="theme-color" content="#ffc107" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shamnath M | Full-Stack Developer" />
+  <meta property="og:description" content="Portfolio of Shamnath M — Full-Stack Developer in Chennai, India (B.E. CSE Class of 2027). Explore Campus Hub, NIOSHY, ATMS, and API Security Testing Platform." />
+  <meta property="og:image" content="assets/portfolio-hero.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shamnath M | Full-Stack Developer" />
+  <meta name="twitter:description" content="Full-Stack Developer portfolio featuring Campus Hub, NIOSHY, ATMS, and Automated API Security Testing Platform." />
+  <meta name="twitter:image" content="assets/portfolio-hero.png" />
+  <title>Shamnath M | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#home">SHAMNATH M</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main id="main">
-      <section class="hero section" id="home">
-        <div class="hero-copy reveal">
-          <p class="eyebrow collaboration-line"><span></span><span class="pulse-text">Curious minds build better things.</span></p>
-          <p class="lede">I'm <strong>Shamnath M</strong>, a final-year Computer Science undergraduate who enjoys meeting curious tech people and building responsive, useful software together.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
-            <a class="button button-quiet" href="assets/Shamnath-Developer-Resume.pdf" download>Download resume</a>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-portrait"><img src="assets/shamnath-hero-transparent.png" width="660" height="861" decoding="async" fetchpriority="high" alt="Shamnath M in a navy blazer" /></div>
+      <div class="hero-panel">
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, I’m</p>
+          <h1>Shamnath M</h1>
+          <p class="hero-role">Full-Stack Developer</p>
+          <p class="hero-location">Chennai, India · Class of 2027 · Open to Full-Stack &amp; SDE Roles</p>
+          <p class="hero-summary">I build responsive web applications, practical REST APIs, and database-backed products with React, Node.js, Express, Python, and MongoDB.</p>
+          <div class="profile-links" aria-label="Professional profiles">
+            <a class="social-icon" href="https://github.com/Shamnath27" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.54 1.04 1.54 1.04.9 1.54 2.35 1.1 2.92.84.09-.65.35-1.1.64-1.35-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.5 9.5 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.35 4.69-4.58 4.94.36.31.68.9.68 1.82v2.7c0 .26.18.57.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+            <a class="social-icon" href="https://www.linkedin.com/in/shamnath-m-1717262a1/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.1 3.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6ZM3.6 8.5h3v12h-3v-12Zm5 0h2.9v1.64h.04c.4-.77 1.4-1.89 3.35-1.89 3.58 0 4.24 2.36 4.24 5.43v6.82h-3v-6.04c0-1.44-.03-3.29-2-3.29-2 0-2.31 1.57-2.31 3.19v6.14h-3v-12Z"/></svg></a>
+            <a class="social-icon" href="https://www.instagram.com/king_sham.027/" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm0 2A3.2 3.2 0 0 0 4 7.2v9.6A3.2 3.2 0 0 0 7.2 20h9.6a3.2 3.2 0 0 0 3.2-3.2V7.2A3.2 3.2 0 0 0 16.8 4H7.2Zm10.6 1.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></a>
+            <a class="social-icon" href="mailto:shamnath243@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3V5Zm2 2v.5l7 4.67 7-4.67V7H5Zm14 10V9.9l-7 4.67-7-4.67V17h14Z"/></svg></a>
           </div>
-          <div class="social-links" aria-label="Professional links">
-            <a href="https://github.com/Shamnath27" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-            <a href="https://www.linkedin.com/in/sham-nath" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-            <a href="mailto:shamnath243@gmail.com">Email <span>↗</span></a>
+          <a class="button" href="#contact">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">About Me</p>
+          <h2>Building useful software from clear requirements.</h2>
+          <p>I’m Shamnath M, a final-year Computer Science undergraduate with hands-on experience in full-stack development, database integration, and production feature testing.</p>
+          <p>My work starts with a practical workflow and follows it through interface design, API logic, data handling, and testing. I am seeking an entry-level software engineering role where I can contribute to a collaborative team and keep improving as an engineer.</p>
+          <div class="resume-actions">
+            <a class="button" href="assets/Shamnath-Resume.pdf" target="_blank" rel="noopener noreferrer">View resume <span>↗</span></a>
+            <a class="button button-outline" href="assets/Shamnath-Resume.pdf" download="Shamnath-Resume.pdf">Download resume <span>↓</span></a>
           </div>
         </div>
-        <aside class="portrait-frame reveal" aria-label="Portrait of Shamnath M">
-          <div class="portrait-glow"></div><img src="assets/shamnath-profile.png" alt="Shamnath M in a navy suit" />
-          <div class="portrait-caption"><span>Shamnath M</span><small>Software developer in the making</small></div>
-          <div class="portrait-orbit" aria-hidden="true">CREATE · LEARN · COLLABORATE ·</div>
+      </div>
+    </section>
+
+    <section class="section experience-band" id="experience">
+      <div class="container centered-intro">
+        <p class="eyebrow">Experience</p>
+        <h2>Hands-on experience</h2>
+        <p>Work completed in internship environments with real modules, technical requirements, and testing responsibilities.</p>
+      </div>
+      <div class="container experience-grid">
+        <article>
+          <div class="role-top"><span>Jan 2026</span><span>Chennai</span></div>
+          <h3>Web Development Intern</h3>
+          <h4>Armoured Vehicles Nigam Limited</h4>
+          <ul>
+            <li>Built Course Management, Faculty Records, Feedback, and Report Generation modules.</li>
+            <li>Connected MS Access databases through ODBC for reliable data operations.</li>
+            <li>Tested features end to end and resolved functional defects before delivery.</li>
+          </ul>
+        </article>
+        <article>
+          <div class="role-top"><span>Nov 2025</span><span>Chennai</span></div>
+          <h3>Software Development Intern</h3>
+          <h4>OneYes Infotech Solutions</h4>
+          <ul>
+            <li>Developed responsive features using React and Node.js/Express.</li>
+            <li>Structured REST endpoints and supported MongoDB document workflows.</li>
+            <li>Translated requirements into UI/UX prototypes with Figma.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container centered-intro">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected work</h2>
+        <p>Four products that show my approach to full-stack systems, security automation, user workflows, and data-driven interfaces.</p>
+      </div>
+      <div class="container project-stack">
+        <article class="project-feature">
+          <div class="project-media project-carousel" data-carousel>
+            <div class="slide is-active"><img src="assets/campus-1.png" loading="lazy" decoding="async" alt="Campus Hub assessment landing page and coding preview" /></div>
+            <div class="slide"><img src="assets/campus-2.png" loading="lazy" decoding="async" alt="Campus Hub student portal overview" /></div>
+            <div class="slide"><img src="assets/campus-3.png" loading="lazy" decoding="async" alt="Campus Hub assessment results and analytics" /></div>
+            <div class="slide-controls">
+              <button type="button" aria-label="Show Campus Hub image one" class="is-active">01</button>
+              <button type="button" aria-label="Show Campus Hub image two">02</button>
+              <button type="button" aria-label="Show Campus Hub image three">03</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <p class="project-index">01 / MERN assessment platform</p>
+            <h3>Campus Hub</h3>
+            <h4>Assessment &amp; Evaluation System</h4>
+            <p>Role-based system where faculty create and evaluate MCQ, coding, and short-answer assessments, while students complete timed assessments with autosave and results.</p>
+            <ul class="tags">
+              <li>MongoDB</li>
+              <li>Express.js</li>
+              <li>React.js</li>
+              <li>Node.js</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://campushub-platform.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+              <a class="text-link" href="https://github.com/Shamnath27" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-feature reverse">
+          <div class="project-media project-carousel" data-carousel>
+            <div class="slide is-active"><img src="assets/nioshy-login.png" loading="lazy" decoding="async" alt="NIOSHY Google authentication sign-in screen" /></div>
+            <div class="slide"><img src="assets/nioshy-dashboard.png" loading="lazy" decoding="async" alt="NIOSHY notes workspace dashboard" /></div>
+            <div class="slide"><img src="assets/nioshy-tracker.png" loading="lazy" decoding="async" alt="NIOSHY productivity tracker and Zami assistant" /></div>
+            <div class="slide-controls">
+              <button type="button" aria-label="Show NIOSHY login image" class="is-active">01</button>
+              <button type="button" aria-label="Show NIOSHY dashboard image">02</button>
+              <button type="button" aria-label="Show NIOSHY tracker image">03</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <p class="project-index">02 / Productivity workspace</p>
+            <h3>NIOSHY</h3>
+            <h4>Smart Notes &amp; Productivity Workspace</h4>
+            <p>Responsive notes workspace with folders, labels, reminders, calendar, search, Google authentication, cloud persistence, and Zami, a guided in-app assistant.</p>
+            <ul class="tags">
+              <li>React.js</li>
+              <li>JavaScript</li>
+              <li>Google OAuth</li>
+              <li>Cloud Storage</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="http://nioshy.netlify.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+              <a class="text-link" href="https://github.com/Shamnath27" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-feature">
+          <div class="project-media project-carousel" data-carousel>
+            <div class="slide is-active"><img src="assets/atms-overview.jpg" loading="lazy" decoding="async" alt="ATMS trading platform overview dashboard" /></div>
+            <div class="slide"><img src="assets/atms-analysis.png" loading="lazy" decoding="async" alt="ATMS market analysis chart view" /></div>
+            <div class="slide"><img src="assets/atms-portfolio.jpg" loading="lazy" decoding="async" alt="ATMS portfolio management view" /></div>
+            <div class="slide"><img src="assets/atms-risk.png" loading="lazy" decoding="async" alt="ATMS risk management and capital preservation calculators" /></div>
+            <div class="slide-controls">
+              <button type="button" aria-label="Show ATMS overview image" class="is-active">01</button>
+              <button type="button" aria-label="Show ATMS analysis image">02</button>
+              <button type="button" aria-label="Show ATMS portfolio image">03</button>
+              <button type="button" aria-label="Show ATMS risk management image">04</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <p class="project-index">03 / Full-stack product</p>
+            <h3>ATMS</h3>
+            <h4>AI Trade Management System</h4>
+            <p>Paper-trading platform prototype with virtual trading, portfolio tracking, stock analysis, trade journaling, risk controls, price alerts, and AI-assisted market analysis.</p>
+            <ul class="tags">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB Atlas</li>
+              <li>FastAPI</li>
+              <li>Gemini API</li>
+              <li>Socket.IO</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/Shamnath27" target="_blank" rel="noopener noreferrer">Request project details <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-feature reverse">
+          <div class="project-media project-carousel" data-carousel>
+            <div class="slide is-active"><img src="assets/api-sec-dashboard.png" loading="lazy" decoding="async" alt="API Security Testing Platform dashboard overview" /></div>
+            <div class="slide"><img src="assets/api-sec-login.png" loading="lazy" decoding="async" alt="API Security Testing Platform login screen" /></div>
+            <div class="slide"><img src="assets/api-sec-configure.png" loading="lazy" decoding="async" alt="Configure new OWASP API security scan modules" /></div>
+            <div class="slide"><img src="assets/api-sec-progress.png" loading="lazy" decoding="async" alt="Asynchronous API security scan progress tracker" /></div>
+            <div class="slide"><img src="assets/api-sec-findings.png" loading="lazy" decoding="async" alt="Completed API security scan findings and PDF report export" /></div>
+            <div class="slide-controls">
+              <button type="button" aria-label="Show API Security dashboard image" class="is-active">01</button>
+              <button type="button" aria-label="Show API Security login image">02</button>
+              <button type="button" aria-label="Show API Security scan configuration image">03</button>
+              <button type="button" aria-label="Show API Security scan progress image">04</button>
+              <button type="button" aria-label="Show API Security findings report image">05</button>
+            </div>
+          </div>
+          <div class="project-details">
+            <p class="project-index">04 / Security engineering</p>
+            <h3>API Security Testing Platform</h3>
+            <h4>Automated OWASP API Top 10 Scanner</h4>
+            <p>Full-stack API security scanner that detects OWASP API Security Top 10 vulnerabilities across 11 modules with CWE mapping, SSRF guards, asynchronous Python threading, live REST polling, PDF reporting, and 39 automated pytest tests.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>SQLite</li>
+              <li>OWASP API Top 10</li>
+              <li>Pytest</li>
+              <li>REST APIs</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/Shamnath27" target="_blank" rel="noopener noreferrer">Request project details <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-band" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Technical stack</h2>
+        </div>
+        <div class="skills-list">
+          <article><h3>Languages</h3><p>Java, JavaScript, Python, SQL</p></article>
+          <article><h3>Frontend</h3><p>React.js, HTML5, CSS3, Responsive UI, Figma</p></article>
+          <article><h3>Backend &amp; Data</h3><p>Node.js, Express.js, FastAPI, Flask, MongoDB, MySQL, SQLite, REST APIs</p></article>
+          <article><h3>Security & Workflow</h3><p>JWT Authentication, Socket.IO, Git, GitHub, Pytest, Testing, Debugging</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education">
+      <div class="container education-grid">
+        <div>
+          <p class="eyebrow">Education</p>
+          <h2>B.E. in Computer Science</h2>
+          <p>Vel Tech Multi Tech Engineering College, Chennai</p>
+          <strong>2023 - 2027</strong>
+        </div>
+        <div>
+          <p class="eyebrow">Certifications</p>
+          <ul>
+            <li>Java Programming &amp; Algorithms <span>Coursera</span></li>
+            <li>Web Development Fundamentals <span>freeCodeCamp</span></li>
+            <li>Cyber Security <span>AVNL Institute of Learning</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-band" id="contact">
+      <div class="container contact-grid">
+        <form id="contact-form">
+          <p class="eyebrow">Contact</p>
+          <h2>Start a conversation</h2>
+          <label>Name<input name="name" required placeholder="Full name" /></label>
+          <label>Email<input name="email" type="email" required placeholder="Email address" /></label>
+          <label>Subject<input name="subject" required placeholder="Subject" /></label>
+          <label>Message<textarea name="message" required placeholder="Tell me about the role, project, or opportunity."></textarea></label>
+          <button class="button" type="submit">Send message</button>
+        </form>
+        <aside>
+          <p class="eyebrow">Details</p>
+          <h2>Get in touch</h2>
+          <p>I am open to entry-level software engineering and web development opportunities. You can contact me directly using the details below.</p>
+          <dl>
+            <dt>Location</dt>
+            <dd>Ambattur, Chennai</dd>
+            <dt>Email</dt>
+            <dd class="email-row">
+              <a href="mailto:shamnath243@gmail.com">shamnath243@gmail.com</a>
+              <button type="button" class="copy-email-btn" data-copy-email="shamnath243@gmail.com" aria-label="Copy email address">Copy email</button>
+            </dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+917094272203">+91 70942 72203</a></dd>
+            <dt>Profiles</dt>
+            <dd><a href="https://github.com/Shamnath27" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/shamnath-m-1717262a1/" target="_blank" rel="noreferrer">LinkedIn</a></dd>
+          </dl>
         </aside>
-      </section>
+      </div>
+    </section>
+  </main>
 
-      <section class="section split-section" id="about">
-        <p class="section-label reveal">ABOUT</p>
-        <div class="section-content reveal">
-          <h2>I enjoy turning real workflows into clear, practical interfaces.</h2>
-          <p>At Vel Tech Multi Tech Engineering College, I am building foundations in software engineering alongside hands-on work in frontend development, databases, and application workflows. I care about the details that make a product feel reliable: a responsive layout, useful information architecture, and a well-tested flow.</p>
-          <div class="facts"><div><strong>2027</strong><span>Expected graduation</span></div><div><strong>10+</strong><span>NIOSHY features delivered</span></div><div><strong>4</strong><span>Production modules at AVNL</span></div></div>
-        </div>
-      </section>
-
-      <section class="section" id="skills">
-        <div class="section-heading reveal"><p class="section-label">SKILL SET</p><h2>Tools I use to make ideas work.</h2></div>
-        <div class="skill-grid reveal">
-          <article><span class="skill-number">01</span><h3>Languages</h3><p>Java<br />JavaScript (ES6+)<br />Python<br />SQL</p></article>
-          <article><span class="skill-number">02</span><h3>Frontend</h3><p>React.js<br />HTML5 & CSS3<br />Responsive UI<br />Figma prototyping</p></article>
-          <article><span class="skill-number">03</span><h3>Backend & data</h3><p>Node.js & Express.js<br />MongoDB<br />MS Access & ODBC<br />REST APIs</p></article>
-          <article><span class="skill-number">04</span><h3>Practices</h3><p>Git & GitHub<br />OOP<br />Debugging & testing<br />Application workflows</p></article>
-        </div>
-      </section>
-
-      <section class="section" id="experience">
-        <div class="section-heading reveal"><p class="section-label">EXPERIENCE</p><h2>Learning through real delivery.</h2></div>
-        <div class="timeline reveal">
-          <article class="timeline-item"><div class="timeline-meta"><span>Jan 2026</span><span>Chennai</span></div><div><p class="role-type">Web Development Intern</p><h3>Armoured Vehicles Nigam Limited <span>(AVNL)</span></h3><p>Built Course Management, Faculty Records, Feedback Collection, and Report Generation modules for a production web application. Integrated MS Access through ODBC, then tested features end to end and resolved functional defects before delivery.</p><ul class="tags"><li>JavaScript</li><li>MS Access</li><li>ODBC</li><li>Testing</li></ul></div></article>
-          <article class="timeline-item"><div class="timeline-meta"><span>Nov 2025</span><span>Chennai</span></div><div><p class="role-type">Software Development Intern</p><h3>OneYes Infotech Solutions</h3><p>Explored MERN-stack application development through an assigned prototype. Turned early requirements into UI/UX concepts in Figma while learning frontend-backend architecture and application workflow design.</p><ul class="tags"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul></div></article>
-        </div>
-      </section>
-
-      <section class="section" id="projects">
-        <div class="section-heading reveal"><p class="section-label">PROJECTS</p><h2>Projects with a purpose.</h2><p>Each project below is designed as something I can explain from the problem through the implementation.</p></div>
-        <div class="projects-grid">
-          <article class="project-card featured reveal">
-            <div class="project-visual nioshy-visual"><div class="project-gallery"><img class="gallery-login" src="assets/nioshy-login.png" alt="NIOSHY sign-in screen" /><img class="gallery-dashboard" src="assets/nioshy-dashboard.png" alt="NIOSHY dashboard" /><img class="gallery-tracker" src="assets/nioshy-tracker.png" alt="NIOSHY productivity tracker" /></div><span class="project-index">01</span></div>
-            <div class="project-copy"><div><p class="project-type">Featured product / React.js</p><h3>NIOSHY</h3></div><p>A cross-platform workspace that brings notes, folders, labels, reminders, calendar, search and cloud persistence into one focused productivity experience.</p><ul class="tags"><li>React.js</li><li>Google Authentication</li><li>Cloud Storage</li><li>Responsive UI</li></ul><div class="project-links"><a href="https://github.com/Shamnath27" target="_blank" rel="noreferrer">Source code ↗</a><a href="#contact">Ask about it →</a></div></div>
-          </article>
-          <article class="project-card compact reveal">
-            <div class="project-visual course-visual"><span class="project-index">02</span><div class="database-mark">▦</div><div class="module-lines"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
-            <div class="project-copy"><p class="project-type">Database application</p><h3>Course Management System</h3><p>A database-driven academic management application with seven modules: registrations, timetables, faculty and participant records, feedback, and reporting.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SQL</li></ul><a class="text-link" href="https://github.com/Shamnath27" target="_blank" rel="noreferrer">View GitHub ↗</a></div>
-          </article>
-          <article class="project-card portfolio-project reveal">
-            <div class="project-visual portfolio-visual"><div class="portfolio-gallery"><img class="portfolio-shot portfolio-hero-shot" src="assets/portfolio-hero.png" alt="Hero section of Shamnath's portfolio" /><img class="portfolio-shot portfolio-about-shot" src="assets/portfolio-about.png" alt="About section of Shamnath's portfolio" /><img class="portfolio-shot portfolio-contact-shot" src="assets/portfolio-contact.png" alt="Contact section of Shamnath's portfolio" /></div><span class="project-index">03</span></div>
-            <div class="project-copy"><p class="project-type">Personal website</p><h3>Personal Portfolio Website</h3><p>A focused, responsive developer portfolio designed to present my work, experience, technical skills, and contact details in a clear recruiter-friendly format.</p><ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li></ul><a class="text-link" href="#home">Back to website top ↑</a></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section education-section">
-        <p class="section-label reveal">EDUCATION & LEARNING</p>
-        <div class="education-grid reveal"><div><h2>B.E. Computer Science</h2><p>Vel Tech Multi Tech Engineering College, Chennai</p><span>2023 - 2027</span></div><div><h3>Credentials</h3><ul class="credential-list"><li>Data Analysis (Microsoft Excel) <span>Coursera</span></li><li>Web Development Fundamentals <span>freeCodeCamp</span></li><li>Cyber Security <span>AVNL Institute of Learning</span></li></ul></div></div>
-      </section>
-
-      <section class="contact section" id="contact">
-        <p class="section-label reveal">START A CONVERSATION</p>
-        <div class="contact-content reveal"><p class="contact-kicker">Got an idea, role, or technical challenge?</p><h2>Make the first<br /><em>message matter.</em></h2><p>Whether you’re building a product, growing a team, or simply enjoy talking tech, I’d be glad to connect.</p><form class="contact-form" id="contact-form"><label>Your name<input name="name" required placeholder="What should I call you?" /></label><label>Email address<input name="email" type="email" required placeholder="you@company.com" /></label><label>What’s on your mind?<textarea name="message" required rows="3" placeholder="Tell me a little about it..."></textarea></label><button class="button button-primary" type="submit">Send a hello <span aria-hidden="true">↗</span></button></form><a class="email-link" href="mailto:shamnath243@gmail.com">or write directly: shamnath243@gmail.com <span>↗</span></a><div class="contact-bottom"><span>Ambattur, Chennai</span><a href="tel:+917094272203">+91 70942 72203</a></div></div>
-      </section>
-    </main>
-    <footer><a class="brand" href="#home">Mr. <span>Shamnath</span></a><p>Designed & built by Shamnath M · <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
-    <script src="script.js"></script>
-  </body>
+  <footer>
+    <div class="container footer-row">
+      <p>© 2026 Shamnath, Chennai</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+  <script src="portfolio.js"></script>
+</body>
 </html>

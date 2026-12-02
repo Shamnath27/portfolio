@@ -1,35 +1,38 @@
-# Shamnath M Portfolio
+# Shamnath M - Portfolio
 
-A responsive, dependency-free portfolio site built from the factual content in Shamnath's resumes.
+A responsive, dependency-free portfolio for a full-stack developer. It uses plain HTML, CSS, and JavaScript so it can be deployed directly to GitHub Pages, Vercel, or Netlify.
 
-## Run locally
+## What is included
 
-Open `index.html` in a browser. For a local development server (recommended for testing), run one of these from this folder:
+- Updated downloadable resume
+- ATMS featured case study with real project screenshots
+- Campus Hub, NIOSHY, Course Management System, and Portfolio project summaries
+- Experience, skills, education, and direct contact links
+- Responsive navigation and subtle scroll/hover motion
+
+## Local preview
+
+Open `index.html` directly in a browser. For a local server, from this folder run:
 
 ```powershell
 npx serve .
-# or, if Python is installed locally
-python -m http.server 5500
 ```
 
-Then visit the URL shown in your terminal.
+## Add project links
 
-## Before deploymentg
+When you have them, replace the relevant `href="#contact"` values in `index.html` with each project’s Live Demo and GitHub Repository URL. Keep the existing GitHub and LinkedIn profile links unless they change.
 
-1. The current developer resume is already included in `assets/`, so the Download Resume button works.
-2. Replace the two GitHub project links in `index.html` with the individual repository URLs once they are ready.
-3. Add a live NIOSHY link if available.
-4. Test the site at mobile width and on a desktop browser.
+## Deploy to GitHub Pages
 
-## Deploy free with GitHub Pages
+1. Create a new repository on GitHub, for example `portfolio`.
+2. Upload all files and the complete `assets/` folder.
+3. Open **Settings → Pages** in the repository.
+4. Choose **Deploy from a branch**, select `main`, and set the folder to `/(root)`.
+5. Save. GitHub will show your live URL after deployment finishes.
 
-1. Create a GitHub repository named `portfolio` and upload these files.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main`, and choose `/(root)`.
-4. Save and wait for GitHub to show your public portfolio URL.
+## Main files
 
-## Customisation
-
-- Edit portfolio copy and links in `index.html`.
-- Change colours, layout, and responsive rules in `styles.css`.
-- Keep the claims tied to work you can confidently explain in an interview.
+- `index.html` - portfolio content and structure
+- `v2.css` - responsive visual design
+- `v2.js` - menu, cursor glow, and reveal animation
+- `assets/` - resume and project screenshots
