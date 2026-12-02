@@ -244,6 +244,13 @@ html, body {
     margin-top: 22px;
   }
 
+  .experience-grid,
+  .education-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
   .experience-grid {
     gap: 22px;
     margin-top: 36px;
@@ -298,13 +305,27 @@ html, body {
     gap: 6px;
   }
 
-  .contact-grid {
-    gap: 24px;
-  }
-
   .contact-grid form,
   .contact-grid aside {
+    width: 100%;
+    min-width: 0;
     padding: 24px 20px;
+  }
+
+  .contact-grid form {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid form > .eyebrow,
+  .contact-grid form > h2,
+  .contact-grid form > label:last-of-type,
+  .contact-grid form > button {
+    grid-column: auto;
+  }
+
+  .contact-grid dd,
+  .contact-grid dd a {
+    overflow-wrap: anywhere;
   }
 
   .contact-grid h2 {
